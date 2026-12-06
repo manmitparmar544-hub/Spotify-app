@@ -1,0 +1,82 @@
+body{
+    background-color: rgb(16, 16, 16);
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.main1{
+    margin-top: 100px;
+    
+}
+.logo{
+    font-size: 40px;
+    margin-top: 20px;
+
+}
+.fa-spotify{
+    color: white;
+    background-color: black;
+    padding: 5px;
+}
+.label-box{
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+label{
+    margin-right: 230px;
+    margin-bottom: 10px;
+}
+input{
+    width: 250px;
+    padding: 10px;
+    margin-bottom: 10px;
+    background-color: rgb(16, 16, 16);
+    border: 1px solid  #fffcfc;
+    border-radius: 5px;
+    color: white;
+}
+.input1{
+    padding: 10px 110px;
+    border-radius: 20px;
+    text-decoration: none;
+    background-color: rgb(106, 228, 106);
+    color: black;
+    font-weight: bold;
+    border: none;
+    margin-top: 0px;
+    margin-bottom: 0px;
+}
+.go:hover {
+    transform: scale(1.1);
+}
+.input0{
+    display: flex;
+    flex-direction: column;
+    width:300px;
+    gap:15px;
+    
+}
+.log{
+  
+    
+}
+.sub{
+    border-radius: 20px;
+    background-color: transparent;
+    border: 1px solid #fffcfc;
+    padding: 10px;
+    color: whitesmoke;
+    text-decoration: none;
+}
+.footer1{
+    color: white;
+    display: flex;
+    flex-direction: column;
+    margin-top: 30px;
+}
+.footer2{
+    border: none;
+    font-size: 15px;
+    color: white;
+    text-decoration: none;
+}
